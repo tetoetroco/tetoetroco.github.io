@@ -26,3 +26,8 @@ Publicar só após aprovação do Felipe. Rodar 60–90 dias, 2–3 posts/semana
 ## QA 2026-12-30 (varredura pré-publicação)
 Corrigidos: logo (background-clip vazando para o ícone), menu mobile sem quebra, grade estourando em telas <340px, tabelas sem rolagem no celular, disclaimer no dark automático, barra de leitura na home/divisão por zero, flash de tema, contraste de links/botão, foco visível, âncora sob o header fixo, favicon/OG/Twitter/JSON-LD, título da home, tempos de leitura inflados, MDR (era 1,06%/2,09% "3º tri"; correto 1,06% débito e 2,11% crédito no 1º semestre de 2026), limite proporcional 2027 exato (R$ 9.166,67), sinal de migração desatualizado (até 2 empregados a partir de 2027), fonte da LC 238/2026 no Planalto, margem de contribuição × lucro na precificação, página de privacidade/404/robots criadas.
 Validação: 11 HTML, links internos e âncoras OK, tags balanceadas, 1 h1/página, JSON-LD válido, contas conferidas, JS sem erro de sintaxe. Não publicado.
+
+## Calculadora + performance mobile (2026-12-30)
+- Nova página calculadora-mei.html: DAS 2026 (multa 0,33%/dia teto 20%, sem juros Selic), precificação custo/(1-margem-taxa), limite R$ 81 mil com barra e alertas. Destaque na home + menu em todas as páginas.
+- Performance: removido backdrop-filter, sombras/gradientes decorativos cortados no mobile, content-visibility nos cards, app.js com defer e barra de leitura via transform+rAF. Sem dependências externas.
+- Links/âncoras testados: nenhum quebrado. Aguardando aprovação para publicar (subir calculadora-mei.html + index/assets/páginas alteradas ao repo mei-no-azul).

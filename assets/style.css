@@ -22,7 +22,7 @@ a{color:var(--brand);text-decoration:none}
 a:hover{text-decoration:underline}
 .wrap{max-width:1120px;margin:auto;padding:0 20px}
 /* header */
-header{position:sticky;top:0;z-index:50;background:var(--header);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 0}
 .logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.28rem;color:var(--ink);letter-spacing:-.03em}
 .logo:hover{text-decoration:none}
@@ -48,9 +48,9 @@ h2{font-size:clamp(1.55rem,3.4vw,2.3rem);line-height:1.12;letter-spacing:-.03em}
 .hero .lead{color:#c7d6f5}
 .btn{display:inline-flex;align-items:center;gap:9px;background:var(--grad);color:#fff;padding:14px 26px;border-radius:999px;font-weight:800;margin:16px 10px 0 0;box-shadow:0 14px 32px rgba(37,99,235,.45);transition:.2s;border:1px solid transparent}
 .btn:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 20px 40px rgba(37,99,235,.5)}
-.btn.alt{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.35);box-shadow:none;backdrop-filter:blur(6px)}
+.btn.alt{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.35);box-shadow:none}
 .stats{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
-.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:14px 20px;backdrop-filter:blur(6px)}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:14px 20px}
 .stat b{display:block;font-size:1.45rem;letter-spacing:-.02em}
 .stat span{font-size:.82rem;color:#a9bde6;text-transform:uppercase;letter-spacing:.08em;font-weight:700}
 /* section + cards */
@@ -115,3 +115,33 @@ html[data-theme="light"] .disclaimer{background:#fff7ed;color:#7c2d12;border-col
   th,td{padding:10px 8px;font-size:.94rem}
   .hero .btn{display:flex;justify-content:center;margin-right:0}
 }
+
+/* Performance mobile + calculadora 2026-12-30 */
+*{-webkit-tap-highlight-color:transparent}
+a,button,input,select{touch-action:manipulation}
+.card,.banner{content-visibility:auto;contain-intrinsic-size:auto 320px}
+.progress{transform-origin:0 50%;will-change:transform}
+@media(hover:none){.card:hover,.btn:hover,.theme-btn:hover{transform:none}}
+@media(max-width:640px){
+  .hero::before{display:none}
+  .hero,.banner{box-shadow:none}
+  .card{box-shadow:none}
+  .thumb::after{display:none}
+  .thumb svg{filter:none}
+  .btn{box-shadow:none}
+  .logo .mark{box-shadow:none}
+}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:22px;margin:26px 0 60px}
+.tool{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow-sm)}
+.tool h3{margin:.2em 0 .4em;font-size:1.3rem;letter-spacing:-.02em}
+.tool p{color:var(--muted);margin:.2em 0 14px}
+.tool label{display:block;font-weight:700;font-size:.92rem;margin:14px 0 6px}
+.tool input,.tool select{width:100%;padding:13px 14px;font-size:1.05rem;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+.tool input:focus,.tool select:focus{outline:3px solid var(--brand2);outline-offset:1px}
+.result{margin-top:18px;background:var(--surface2);border:1px solid var(--line);border-left:5px solid var(--brand2);border-radius:14px;padding:16px 18px}
+.result b.big{display:block;font-size:1.7rem;letter-spacing:-.03em;color:var(--brand)}
+.result .row{display:flex;justify-content:space-between;gap:12px;padding:4px 0;font-size:.98rem}
+.result .row span{color:var(--muted)}
+.bar{height:12px;border-radius:999px;background:var(--line);overflow:hidden;margin:10px 0 4px}
+.bar i{display:block;height:100%;background:var(--grad);border-radius:999px;transition:width .25s}
+.alert{color:#b45309;font-weight:800}

@@ -1,0 +1,98 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora do MEI: DAS, preço de venda e limite | MEI no Azul</title><meta name="description" content="Calculadora gratuita do MEI: valor do DAS 2026 com multa de atraso, preço de venda com custo, margem e taxa, e controle do limite de faturamento de R$ 81 mil.">
+<meta name="theme-color" content="#0b1b4d"><meta property="og:type" content="website"><meta property="og:site_name" content="MEI no Azul"><meta property="og:locale" content="pt_BR"><meta property="og:title" content="Calculadora do MEI | MEI no Azul"><meta property="og:description" content="DAS, preço de venda e limite de faturamento: calcule em segundos, direto no celular."><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Calculadora do MEI | MEI no Azul"><meta name="twitter:description" content="DAS, preço de venda e limite de faturamento: calcule em segundos, direto no celular."><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop stop-color='%230369a1'/%3E%3Cstop offset='.55' stop-color='%2315803d'/%3E%3Cstop offset='1' stop-color='%231d4ed8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Cpath d='M12 44l14-14 9 9 17-17M40 22h12v12' fill='none' stroke='white' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"><script>try{var t=localStorage.getItem('mei-azul-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script><link rel="stylesheet" href="assets/style.css"></head><body>
+<header><div class="wrap nav"><a class="logo" href="index.html"><span class="mark"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>MEI <span class="logo-no">no</span> Azul<i>.</i></a>
+<nav class="menu"><a href="index.html">Início</a><a href="index.html#artigos">Artigos</a><a href="calculadora-mei.html">Calculadora</a><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a><a href="aviso-afiliados.html">Afiliados</a></nav><button class="theme-btn" aria-pressed="false" aria-label="Alternar tema claro/escuro" title="Tema claro/escuro">🌙</button></div></header>
+<main class="wrap"><section class="hero"><p class="eyebrow">Ferramenta gratuita · Direto no celular</p>
+<h1>Calculadora do MEI: <em>DAS, preço e limite</em> em segundos.</h1>
+<p class="lead">Preencha os campos e o resultado aparece na hora — sem cadastro e sem enviar seus dados para lugar nenhum. Tudo é calculado no seu aparelho.</p>
+<a class="btn" href="#das">Calcular o DAS</a><a class="btn alt" href="#preco">Calcular preço</a><a class="btn alt" href="#limite">Ver o limite</a></section>
+
+<div class="calc-grid">
+<section class="tool" id="das"><span class="tag">Imposto mensal</span><h3>Quanto é o DAS?</h3>
+<p>Valor mensal do DAS-MEI em 2026 por tipo de atividade, com estimativa de multa se atrasar.</p>
+<label for="das-tipo">Sua atividade</label>
+<select id="das-tipo">
+<option value="82.05">Comércio ou indústria — R$ 82,05</option>
+<option value="86.05">Prestação de serviços — R$ 86,05</option>
+<option value="87.05">Comércio e serviços — R$ 87,05</option>
+</select>
+<label for="das-atraso">Dias de atraso (0 se está em dia)</label>
+<input id="das-atraso" type="number" inputmode="numeric" min="0" max="3650" value="0">
+<div class="result" aria-live="polite"><span>Total a pagar</span><b class="big" id="das-total">R$ 82,05</b>
+<div class="row"><span>DAS do mês</span><b id="das-base">R$ 82,05</b></div>
+<div class="row"><span>Multa estimada</span><b id="das-multa">R$ 0,00</b></div>
+<div class="row"><span>Vencimento</span><b>Dia 20 de cada mês</b></div></div>
+<p class="small">Multa de 0,33% ao dia, limitada a 20%, mais juros pela Selic — os juros não entram nesta estimativa. Emita a guia oficial no Portal do Empreendedor (gov.br). <a href="posts/das-mei-2026-valor-vencimento.html">Entenda o DAS →</a></p>
+</section>
+
+<section class="tool" id="preco"><span class="tag">Precificação</span><h3>Qual preço cobrar?</h3>
+<p>Preço de venda a partir do custo, da margem que você quer e da taxa (cartão, marketplace, comissão).</p>
+<label for="preco-custo">Custo total do produto/serviço (R$)</label>
+<input id="preco-custo" type="number" inputmode="decimal" min="0" step="0.01" value="30">
+<label for="preco-margem">Margem que você quer (%)</label>
+<input id="preco-margem" type="number" inputmode="decimal" min="0" max="95" step="1" value="40">
+<label for="preco-taxa">Taxa sobre a venda (%)</label>
+<input id="preco-taxa" type="number" inputmode="decimal" min="0" max="95" step="0.1" value="5">
+<div class="result" aria-live="polite"><span>Preço de venda</span><b class="big" id="preco-total">R$ 54,55</b>
+<div class="row"><span>Sobra para você</span><b id="preco-lucro">R$ 21,82</b></div>
+<div class="row"><span>Taxa paga</span><b id="preco-taxa-rs">R$ 2,73</b></div></div>
+<p class="small">Conta: preço = custo ÷ (1 − margem − taxa). Margem e taxa juntas precisam ficar abaixo de 100%. <a href="posts/precificacao-mei-como-calcular-preco.html">Guia de precificação →</a></p>
+</section>
+
+<section class="tool" id="limite"><span class="tag">Limite de faturamento</span><h3>Estou perto do teto?</h3>
+<p>Limite do MEI em 2026: R$ 81.000 no ano (média de R$ 6.750 por mês).</p>
+<label for="lim-faturado">Quanto já faturou neste ano (R$)</label>
+<input id="lim-faturado" type="number" inputmode="decimal" min="0" step="100" value="30000">
+<label for="lim-meses">Meses que faltam para acabar o ano</label>
+<input id="lim-meses" type="number" inputmode="numeric" min="0" max="12" value="6">
+<div class="result" aria-live="polite"><span>Você já usou do limite</span><b class="big" id="lim-pct">37%</b>
+<div class="bar"><i id="lim-bar" style="width:37%"></i></div>
+<div class="row"><span>Ainda pode faturar</span><b id="lim-resta">R$ 51.000,00</b></div>
+<div class="row"><span>Por mês, até dezembro</span><b id="lim-mes">R$ 8.500,00</b></div>
+<p class="small" id="lim-aviso"></p></div>
+<p class="small">Passou de 20% acima do limite, o desenquadramento pode ser retroativo. <a href="posts/limite-mei-2026-2027-o-que-fazer-se-passar.html">O que fazer se passar →</a></p>
+</section>
+</div>
+
+<div class="disclaimer"><strong>Aviso importante:</strong> esta calculadora é uma estimativa educativa, com valores de 2026. Não substitui a guia oficial do DAS nem a orientação do seu contador. Confira sempre nas fontes oficiais (gov.br, Receita Federal, Sebrae).</div>
+</main>
+<script>
+(function(){
+var fmt=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'});
+function num(id){var v=parseFloat(document.getElementById(id).value.replace(',','.'));return isNaN(v)||v<0?0:v}
+function set(id,txt){document.getElementById(id).textContent=txt}
+function das(){
+  var base=parseFloat(document.getElementById('das-tipo').value);
+  var dias=Math.min(num('das-atraso'),3650);
+  var multa=base*Math.min(0.0033*dias,0.20);
+  set('das-base',fmt.format(base));set('das-multa',fmt.format(multa));set('das-total',fmt.format(base+multa));
+}
+function preco(){
+  var custo=num('preco-custo'),margem=num('preco-margem')/100,taxa=num('preco-taxa')/100;
+  if(margem+taxa>=1){set('preco-total','—');set('preco-lucro','Margem + taxa ≥ 100%');set('preco-taxa-rs','—');return}
+  var p=custo/(1-margem-taxa);
+  set('preco-total',fmt.format(p));set('preco-lucro',fmt.format(p*margem));set('preco-taxa-rs',fmt.format(p*taxa));
+}
+function limite(){
+  var teto=81000,fat=num('lim-faturado'),meses=Math.min(num('lim-meses'),12);
+  var pct=Math.min(fat/teto*100,100),resta=Math.max(teto-fat,0);
+  set('lim-pct',Math.round(fat/teto*100)+'%');
+  document.getElementById('lim-bar').style.width=pct+'%';
+  set('lim-resta',fmt.format(resta));
+  set('lim-mes',meses>0?fmt.format(resta/meses):'—');
+  var av=document.getElementById('lim-aviso');
+  if(fat>teto*1.2){av.textContent='⚠️ Mais de 20% acima do limite: procure um contador já — o desenquadramento pode valer desde janeiro.';av.className='small alert'}
+  else if(fat>teto){av.textContent='⚠️ Você passou do limite. Fale com um contador sobre o desenquadramento.';av.className='small alert'}
+  else if(fat>teto*0.8){av.textContent='Atenção: você já passou de 80% do limite do ano.';av.className='small alert'}
+  else{av.textContent='Dentro do limite, com folga.';av.className='small'}
+}
+[['das-tipo','change',das],['das-atraso','input',das],['preco-custo','input',preco],['preco-margem','input',preco],['preco-taxa','input',preco],['lim-faturado','input',limite],['lim-meses','input',limite]].forEach(function(x){
+  document.getElementById(x[0]).addEventListener(x[1],x[2]);
+});
+das();preco();limite();
+})();
+</script>
+<footer><div class="wrap"><strong>MEI no Azul</strong> — finanças e gestão para MEI e autônomo, sem complicação.<br>
+<span class="small"><strong>Aviso importante:</strong> conteúdo educativo e geral, não é consultoria contábil, fiscal ou financeira. Valores, limites e prazos mudam: confira sempre nas fontes oficiais (gov.br, Receita Federal, Sebrae) e, no seu caso concreto, fale com seu contador. Alguns links podem ser de afiliado, identificados com #publi; veja o <a href="aviso-afiliados.html">aviso de afiliados</a> e a <a href="privacidade.html">política de privacidade</a>.</span></div></footer>
+<script defer src="assets/app.js"></script></body></html>

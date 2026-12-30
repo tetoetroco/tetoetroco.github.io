@@ -20,9 +20,16 @@
     });
     if(document.querySelector('body>article')){
       var bar=document.createElement('div');bar.className='progress';document.body.appendChild(bar);
+      bar.style.width='100%';bar.style.transform='scaleX(0)';
+      var tick=false;
       addEventListener('scroll',function(){
-        var h=document.documentElement;
-        var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?Math.min(100,h.scrollTop/max*100):0)+'%';
+        if(tick)return;tick=true;
+        requestAnimationFrame(function(){
+          var h=document.documentElement;
+          var max=h.scrollHeight-h.clientHeight;
+          bar.style.transform='scaleX('+(max>0?Math.min(1,h.scrollTop/max):0)+')';
+          tick=false;
+        });
       },{passive:true});
     }
   });

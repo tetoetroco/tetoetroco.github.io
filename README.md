@@ -1,4 +1,4 @@
-# MEI no Azul — prévia (não publicado)
+# Teto & Troco (antes MEI no Azul, renomeado em 2026-12-30 por escolha do Felipe)
 
 Blog de finanças/gestão para MEI e autônomo, reaproveitando o design tecnológico moderno de `../blog-teste/` (hero, cards, dark/light, responsivo, sem dependências externas).
 
@@ -31,3 +31,7 @@ Validação: 11 HTML, links internos e âncoras OK, tags balanceadas, 1 h1/pági
 - Nova página calculadora-mei.html: DAS 2026 (multa 0,33%/dia teto 20%, sem juros Selic), precificação custo/(1-margem-taxa), limite R$ 81 mil com barra e alertas. Destaque na home + menu em todas as páginas.
 - Performance: removido backdrop-filter, sombras/gradientes decorativos cortados no mobile, content-visibility nos cards, app.js com defer e barra de leitura via transform+rAF. Sem dependências externas.
 - Links/âncoras testados: nenhum quebrado. Aguardando aprovação para publicar (subir calculadora-mei.html + index/assets/páginas alteradas ao repo mei-no-azul).
+
+## Renomeação 2026-12-30
+- Nome/logo/títulos/sobre: Teto & Troco (teto = limite de faturamento; troco = sobra no caixa). Posts e calculadora mantidos.
+- Publicado no repo atual felipeguidtna78-rgb/mei-no-azul (URL ainda com nome pessoal). Próximo passo, só com o Felipe: criar organização GitHub `tetoetroco`, transferir/criar repo nela, selecionar no app Muse, ativar Pages -> https://tetoetroco.github.io/<repo>/ sem nome pessoal. Não criar conta/org sem ele.

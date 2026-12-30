@@ -1,4 +1,4 @@
-/* MEI no Azul — reaproveita design system tech moderno do blog-teste */
+/* Teto & Troco — reaproveita design system tech moderno do blog-teste */
 :root{
   --bg:#f4f6fb; --bg2:#e9eef9; --surface:#ffffff; --surface2:#eef2fa;
   --ink:#0b1226; --muted:#54627d; --line:#dbe3f2;
@@ -27,7 +27,7 @@ header{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px s
 .logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.28rem;color:var(--ink);letter-spacing:-.03em}
 .logo:hover{text-decoration:none}
 .logo .mark{width:36px;height:36px;border-radius:11px;background:var(--grad);display:grid;place-items:center;color:#fff;box-shadow:0 8px 20px rgba(37,99,235,.4);flex:none}
-.logo .logo-no{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo .logo-amp{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .logo .mark{background-clip:border-box;-webkit-background-clip:border-box;color:#fff}
 .logo i{font-style:normal;color:var(--brand2)}
 .menu{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-weight:650;font-size:.95rem}

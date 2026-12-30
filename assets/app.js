@@ -1,6 +1,6 @@
-// MEI no Azul — tema dark/light + barra de leitura
+// Teto & Troco — tema dark/light + barra de leitura
 (function(){
-  var saved=null; try{saved=localStorage.getItem('mei-azul-theme')}catch(e){}
+  var saved=null; try{saved=localStorage.getItem('teto-troco-theme')}catch(e){}
   if(saved==='dark'||saved==='light') document.documentElement.setAttribute('data-theme',saved);
   document.addEventListener('DOMContentLoaded',function(){
     var btn=document.querySelector('.theme-btn');
@@ -15,7 +15,7 @@
       var dark=cur?cur==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
       var next=dark?'light':'dark';
       document.documentElement.setAttribute('data-theme',next);
-      try{localStorage.setItem('mei-azul-theme',next)}catch(e){}
+      try{localStorage.setItem('teto-troco-theme',next)}catch(e){}
       icon();
     });
     if(document.querySelector('body>article')){

@@ -34,3 +34,29 @@
     }
   });
 })();
+// Resposta imediata: feedback no toque + prefetch/prerender de links internos
+(function(){
+  var seen={};
+  function warm(href){
+    if(!href||seen[href])return;seen[href]=1;
+    try{var l=document.createElement('link');l.rel='prefetch';l.href=href;document.head.appendChild(l);}catch(e){}
+  }
+  document.addEventListener('pointerdown',function(e){
+    var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
+    var card=a.closest('.card');if(card)card.classList.add('tapped');
+    if(a.hostname===location.hostname)warm(a.href);
+  },{passive:true});
+  // Pré-carrega páginas internas quando o aparelho está ocioso
+  function idleWarm(){
+    document.querySelectorAll('a[href$=".html"],a[href*=".html#"]').forEach(function(a){
+      if(a.hostname===location.hostname)warm(a.href.split('#')[0]);
+    });
+  }
+  if('requestIdleCallback' in window)requestIdleCallback(idleWarm,{timeout:2500});
+  else setTimeout(idleWarm,1200);
+  try{
+    var s=document.createElement('script');s.type='speculationrules';
+    s.textContent=JSON.stringify({prerender:[{where:{and:[{href_matches:'/*.html'},{not:{href_matches:'/*#*'}}]},eagerness:'moderate'}]});
+    document.head.appendChild(s);
+  }catch(e){}
+})();

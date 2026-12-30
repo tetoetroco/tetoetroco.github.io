@@ -1,1 +1,28 @@
-# mei-no-azul
+# MEI no Azul — prévia (não publicado)
+
+Blog de finanças/gestão para MEI e autônomo, reaproveitando o design tecnológico moderno de `../blog-teste/` (hero, cards, dark/light, responsivo, sem dependências externas).
+
+## Conteúdo
+- `index.html` — home + 5 artigos
+- `posts/das-mei-2026-valor-vencimento.html` — DAS 2026 (R$ 82,05–87,05, dia 20)
+- `posts/limite-mei-2026-2027-o-que-fazer-se-passar.html` — limite R$ 81 mil (2026) → R$ 110 mil (2027, LC 238/2026), DASN-SIMEI 31/05
+- `posts/precificacao-mei-como-calcular-preco.html` — fórmula, taxas no divisor, ponto de equilíbrio
+- `posts/fluxo-de-caixa-mei-planilha-simples.html` — saldo, previsto × realizado, pró-labore
+- `posts/taxa-maquininha-mei-como-comparar.html` — MDR, antecipação, Pix PJ, custo total do mix
+- `sobre.html`, `contato.html`, `aviso-afiliados.html`, `privacidade.html`, `404.html`, `robots.txt` — disclaimer e #publi em todas as páginas (rodapé + boxes)
+
+Fontes oficiais citadas: gov.br/Portal do Empreendedor, Receita Federal (PGMEI/DASN-SIMEI), Sebrae, Banco Central (MDR). Nenhum link de afiliado real inserido.
+
+## Critério do teste
+Publicar só após aprovação do Felipe. Rodar 60–90 dias, 2–3 posts/semana, medindo acessos (visitas, origem, posts mais lidos). Permanecer se o orgânico crescer; trocar de nicho se seguir perto de zero com publicação consistente.
+
+## Antes de publicar
+- [ ] Aprovação do Felipe (nome, visual, textos)
+- [x] Política de privacidade (sem coleta; tema salvo no aparelho)
+- [ ] Contato real (canal oficial ainda não definido — página avisa que entra no lançamento)
+- [ ] Analytics/Search Console + sitemap + canonical/OG URL (dependem do domínio/endereço final)
+- [ ] Revisar valores do ano vigente (DAS/limite) na fonte oficial
+
+## QA 2026-12-30 (varredura pré-publicação)
+Corrigidos: logo (background-clip vazando para o ícone), menu mobile sem quebra, grade estourando em telas <340px, tabelas sem rolagem no celular, disclaimer no dark automático, barra de leitura na home/divisão por zero, flash de tema, contraste de links/botão, foco visível, âncora sob o header fixo, favicon/OG/Twitter/JSON-LD, título da home, tempos de leitura inflados, MDR (era 1,06%/2,09% "3º tri"; correto 1,06% débito e 2,11% crédito no 1º semestre de 2026), limite proporcional 2027 exato (R$ 9.166,67), sinal de migração desatualizado (até 2 empregados a partir de 2027), fonte da LC 238/2026 no Planalto, margem de contribuição × lucro na precificação, página de privacidade/404/robots criadas.
+Validação: 11 HTML, links internos e âncoras OK, tags balanceadas, 1 h1/página, JSON-LD válido, contas conferidas, JS sem erro de sintaxe. Não publicado.

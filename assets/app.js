@@ -1,7 +1,7 @@
 // Teto & Troco — tema dark/light + barra de leitura
 (function(){
   var saved=null; try{saved=localStorage.getItem('teto-troco-theme')}catch(e){}
-  if(saved==='dark'||saved==='light') document.documentElement.setAttribute('data-theme',saved);
+  if(!document.documentElement.getAttribute('data-theme')&&(saved==='dark'||saved==='light')) document.documentElement.setAttribute('data-theme',saved);
   document.addEventListener('DOMContentLoaded',function(){
     var btn=document.querySelector('.theme-btn');
     function icon(){

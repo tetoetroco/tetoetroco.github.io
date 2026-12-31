@@ -2,11 +2,11 @@
 <title>Ferramentas grátis p/ pequeno comércio: WhatsApp e etiquetas | Teto &amp; Troco</title>
 <link rel="canonical" href="https://tetoetroco.github.io/ferramentas.html"><meta property="og:url" content="https://tetoetroco.github.io/ferramentas.html">
 <meta name="description" content="Ferramentas gratuitas para MEI e pequeno comércio: gerador de link de WhatsApp para pedidos e etiquetas de preço editáveis para baixar e imprimir, com a logo da sua loja.">
-<meta name="theme-color" content="#0b1b4d"><meta property="og:type" content="website"><meta property="og:site_name" content="Teto &amp; Troco"><meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#f7f9fc"><meta property="og:type" content="website"><meta property="og:site_name" content="Teto &amp; Troco"><meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Ferramentas grátis p/ pequeno comércio | Teto &amp; Troco"><meta property="og:description" content="Link de WhatsApp para pedidos e etiquetas de preço com sua logo, grátis e sem cadastro.">
 <meta property="og:image" content="https://tetoetroco.github.io/assets/og.svg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315803d'/%3E%3Cpath d='M12 44l14-14 9 9 17-17M40 22h12v12' fill='none' stroke='white' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-<script>try{var t=localStorage.getItem('teto-troco-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script>document.documentElement.setAttribute('data-theme','light')</script>
 <link rel="stylesheet" href="assets/style.css?v=5">
 <style>
 body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",system-ui,sans-serif}
@@ -24,19 +24,31 @@ body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",system-ui,san
 #etq{width:100%;height:auto;border-radius:18px;box-shadow:var(--shadow);background:#fff;margin-top:14px}
 .hint{font-size:.86rem;color:var(--muted)}
 @media(max-width:900px){.sticky-dl{position:sticky;bottom:14px;z-index:5}}
+:root{color-scheme:light}.theme-btn{display:none}
+body{background:#f7f9fc;color:#0b1226}
+.hero{background:linear-gradient(160deg,#eef6ff,#e8f7ee);color:#0b1226;box-shadow:none;border:1px solid #dbe3f2;padding:22px 20px;margin:16px 0 6px}
+.hero::before{display:none}
+.hero h1{font-size:clamp(1.5rem,5vw,2.1rem);line-height:1.15;margin:.25em 0}
+.hero .lead{color:#3d4a63;font-size:1rem;margin:.2em 0 0}
+.eyebrow{color:#0369a1;background:#e0f2fe;border-color:#bae6fd}
+.panel{background:#fff;border-color:#e2e8f0;box-shadow:0 4px 18px rgba(11,27,77,.06)}
+details.adv{margin-top:16px;border:1px solid #e2e8f0;border-radius:16px;padding:6px 14px;background:#fbfcfe}
+details.adv summary{font-weight:800;cursor:pointer;padding:10px 0;min-height:44px}
+.menu a{padding:8px 9px}
+@media(max-width:640px){.menu a:nth-child(2),.menu a:nth-child(6),.menu a:nth-child(7){display:none}.wrap{padding:0 14px}}
+
 </style></head><body>
 <header><div class="wrap nav"><a class="logo" href="index.html"><span class="mark"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><circle cx="12" cy="16.5" r="3.5"/></svg></span>Teto <span class="logo-amp">&amp;</span> Troco<i>.</i></a>
 <nav class="menu"><a href="index.html">Início</a><a href="calculadora-mei.html">Calculadora</a><a href="artes.html">Artes</a><a href="ferramentas.html">Ferramentas</a><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a></nav><button class="theme-btn" aria-pressed="false" aria-label="Alternar tema claro/escuro">🌙</button></div></header>
 
 <main class="wrap">
-<section class="hero"><p class="eyebrow">Grátis · Sem cadastro · No celular</p>
-<h1>Ferramentas do pequeno comércio: <em>pedido no WhatsApp</em> e etiqueta de preço.</h1>
-<p class="lead">Duas coisas que tomam tempo toda semana, resolvidas em segundos — e tudo fica no seu aparelho.</p></section>
+<section class="hero"><p class="eyebrow">Grátis · Sem cadastro</p>
+<h1>Ferramentas da loja</h1>
+<p class="lead">Link de WhatsApp e etiquetas de preço.</p></section>
 
 <div class="tools">
 <section class="panel" aria-label="Gerador de link WhatsApp">
-<h2>💬 Link de WhatsApp p/ pedidos</h2>
-<p class="hint">Gere o link que já abre a conversa com a mensagem pronta. Cole na bio do Instagram, no story ou no Google.</p>
+<h2>💬 Link de WhatsApp</h2>
 <label for="w-loja">Nome da loja</label><input type="text" id="w-loja" value="Minha Loja" maxlength="40">
 <label for="w-fone">WhatsApp da loja (com DDD)</label><input type="tel" id="w-fone" inputmode="numeric" placeholder="(11) 99999-9999" maxlength="20">
 <label for="w-tipo">Mensagem pronta</label>
@@ -46,7 +58,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",system-ui,san
 <option value="orcamento">Pedir orçamento</option>
 <option value="reserva">Reservar / encomendar</option>
 </select>
-<label for="w-extra">Detalhe (opcional)</label><input type="text" id="w-extra" placeholder="Ex.: entrega no bairro Centro" maxlength="80">
+<details class="adv"><summary>Detalhe na mensagem</summary><input type="text" id="w-extra" placeholder="Ex.: entrega no bairro Centro" maxlength="80"></details>
 <label>Seu link</label><div class="out" id="w-out">Digite o WhatsApp com DDD para gerar o link.</div>
 <button class="btnbig" id="w-copy" type="button">Copiar link</button>
 <button class="btnbig alt" id="w-open" type="button">Testar link</button>
@@ -54,8 +66,8 @@ body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",system-ui,san
 </section>
 
 <section class="panel" aria-label="Etiquetas de preço">
-<h2>🏷️ Etiquetas de preço p/ imprimir</h2>
-<p class="hint">Uma etiqueta por linha, no formato <strong>produto; preço</strong>. Baixe a folha pronta e imprima ou mande para a gráfica.</p>
+<h2>🏷️ Etiquetas de preço</h2>
+<p class="hint">Uma por linha: <strong>produto; preço</strong></p>
 <label for="e-loja">Nome da loja</label><input type="text" id="e-loja" value="Minha Loja" maxlength="40">
 <label for="e-logo">Logo (opcional)</label><input type="file" id="e-logo" accept="image/*">
 <label for="e-itens">Produtos e preços</label>
@@ -65,13 +77,13 @@ Sobremesa da casa; R$ 12,90
 Combo família; R$ 59,90
 Refrigerante lata; R$ 6,90
 Água mineral; R$ 3,90</textarea>
-<label for="e-cor">Cor das etiquetas</label><input type="color" id="e-cor" value="#0b3d2e">
+<label for="e-cor">Cor das etiquetas</label><input type="color" id="e-cor" value="#15803d">
 <canvas id="etq" width="1240" height="1754"></canvas>
-<button class="btnbig sticky-dl" id="e-dl" type="button">⬇ Baixar folha de etiquetas (PNG)</button>
+<button class="btnbig sticky-dl" id="e-dl" type="button">⬇ Baixar etiquetas</button>
 </section>
 </div>
 
-<section class="banner"><h2>Arte para divulgar também é grátis</h2><p>Stories e feed com sua logo, foto e preço — ou o pack editável para subir no Canva.</p><a class="btn banner-link" href="artes.html">Criar arte →</a></section>
+<section class="banner"><h2>Arte p/ Instagram grátis</h2><a class="btn banner-link" href="artes.html">Criar arte →</a></section>
 </main>
 
 <footer><div class="wrap"><strong>Teto &amp; Troco</strong> — finanças e gestão para MEI e autônomo, sem complicação.<br>

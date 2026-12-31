@@ -1,0 +1,13 @@
+# Teto & Troco
+
+> Finanças e gestão para MEI e autônomo no Brasil: DAS, limite de faturamento, precificação, fluxo de caixa, taxas da maquininha e calculadora gratuita. Conteúdo educativo com fontes oficiais; não é consultoria contábil.
+
+## Páginas principais
+- [Início](https://tetoetroco.github.io/)
+- [Calculadora do MEI](https://tetoetroco.github.io/calculadora-mei.html): DAS, preço, limite e maquininha
+- [DAS do MEI em 2026](https://tetoetroco.github.io/posts/das-mei-2026-valor-vencimento.html)
+- [Limite do MEI 2026/2027](https://tetoetroco.github.io/posts/limite-mei-2026-2027-o-que-fazer-se-passar.html)
+- [Precificação para MEI](https://tetoetroco.github.io/posts/precificacao-mei-como-calcular-preco.html)
+- [Fluxo de caixa do MEI](https://tetoetroco.github.io/posts/fluxo-de-caixa-mei-planilha-simples.html)
+- [Taxa da maquininha](https://tetoetroco.github.io/posts/taxa-maquininha-mei-como-comparar.html)
+- [Sobre](https://tetoetroco.github.io/sobre.html)

@@ -10,6 +10,8 @@
 - [Precificação para MEI](https://tetoetroco.github.io/posts/precificacao-mei-como-calcular-preco.html)
 - [Fluxo de caixa do MEI](https://tetoetroco.github.io/posts/fluxo-de-caixa-mei-planilha-simples.html)
 - [Taxa da maquininha](https://tetoetroco.github.io/posts/taxa-maquininha-mei-como-comparar.html)
+- [Artes editáveis para Instagram](https://tetoetroco.github.io/artes.html): modelos de stories e feed com logo, foto, texto e preço
+- [Ferramentas p/ pequeno comércio](https://tetoetroco.github.io/ferramentas.html): link WhatsApp p/ pedidos e etiquetas de preço
 - [Sobre](https://tetoetroco.github.io/sobre.html)
 
 - Declaração anual do MEI 2027 (DASN-SIMEI): prazo, passo a passo e multa: https://tetoetroco.github.io/posts/declaracao-anual-mei-2027-dasn-simei-passo-a-passo.html

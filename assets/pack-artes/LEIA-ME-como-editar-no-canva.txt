@@ -1,0 +1,22 @@
+PACK DE ARTES EDITÁVEIS — Teto & Troco
+=====================================
+
+O QUE TEM AQUI
+- artes-stories-editaveis-canva.pptx  -> 6 modelos de story (1080x1920)
+- artes-feed-editaveis-canva.pptx     -> 6 modelos de feed retrato (1080x1350)
+- story-*.svg                         -> os mesmos modelos em SVG
+
+COMO EDITAR NO CANVA (grátis)
+1. Entre no Canva (canva.com) e clique em "Criar um design" > "Importar arquivo"
+   (ou arraste o arquivo .pptx para a tela inicial do Canva).
+2. O Canva converte o arquivo em design editável: textos, cores e formas
+   ficam separados, dá para clicar e editar cada um.
+3. Troque "Nome da sua loja", título, texto, preços e chamada.
+4. Apague a caixa "LOGO" e envie a logo da sua loja (Uploads > Fazer upload).
+5. Apague a caixa "COLOQUE A FOTO DO PRODUTO" e envie a foto do produto.
+6. Baixe em PNG (Compartilhar > Baixar) e poste no Instagram.
+
+DICA: também dá para editar direto no site, sem Canva:
+https://tetoetroco.github.io/artes.html
+
+Uso livre para o seu comércio. Feito pelo Teto & Troco.

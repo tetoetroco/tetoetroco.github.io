@@ -1,0 +1,148 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ferramentas grátis p/ pequeno comércio: WhatsApp e etiquetas | Teto &amp; Troco</title>
+<link rel="canonical" href="https://tetoetroco.github.io/ferramentas.html"><meta property="og:url" content="https://tetoetroco.github.io/ferramentas.html">
+<meta name="description" content="Ferramentas gratuitas para MEI e pequeno comércio: gerador de link de WhatsApp para pedidos e etiquetas de preço editáveis para baixar e imprimir, com a logo da sua loja.">
+<meta name="theme-color" content="#0b1b4d"><meta property="og:type" content="website"><meta property="og:site_name" content="Teto &amp; Troco"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Ferramentas grátis p/ pequeno comércio | Teto &amp; Troco"><meta property="og:description" content="Link de WhatsApp para pedidos e etiquetas de preço com sua logo, grátis e sem cadastro.">
+<meta property="og:image" content="https://tetoetroco.github.io/assets/og.svg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315803d'/%3E%3Cpath d='M12 44l14-14 9 9 17-17M40 22h12v12' fill='none' stroke='white' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('teto-troco-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css?v=5">
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",system-ui,sans-serif}
+.hero{border-radius:34px}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start;margin:18px 0 40px}
+@media(max-width:900px){.tools{grid-template-columns:1fr}}
+.panel{background:color-mix(in srgb,var(--surface) 90%,transparent);backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:28px;padding:22px;box-shadow:var(--shadow-sm)}
+.panel h2{margin:.1em 0 .4em}.panel label{display:block;font-weight:700;font-size:.9rem;margin:14px 0 5px}
+.panel input[type=text],.panel input[type=tel],.panel textarea,.panel select{width:100%;padding:13px;border:1px solid var(--line);border-radius:16px;background:var(--surface2);color:var(--ink);font:inherit;font-size:16px;min-height:52px}
+.panel input[type=file]{width:100%;padding:12px;border:1px dashed var(--line);border-radius:16px;background:var(--surface2);color:var(--ink)}
+.panel input[type=color]{width:100%;height:48px;border:1px solid var(--line);border-radius:14px;background:var(--surface2);padding:3px}
+.out{word-break:break-all;background:var(--surface2);border:1px solid var(--line);border-radius:16px;padding:14px;font-size:.92rem}
+.btnbig{display:block;width:100%;margin-top:14px;padding:15px;min-height:56px;border:0;border-radius:18px;background:linear-gradient(92deg,#0369a1,#15803d);color:#fff;font:inherit;font-weight:900;cursor:pointer;box-shadow:0 14px 34px rgba(21,128,61,.32)}
+.btnbig.alt{background:var(--surface2);color:var(--ink);box-shadow:none;border:1px solid var(--line)}
+#etq{width:100%;height:auto;border-radius:18px;box-shadow:var(--shadow);background:#fff;margin-top:14px}
+.hint{font-size:.86rem;color:var(--muted)}
+@media(max-width:900px){.sticky-dl{position:sticky;bottom:14px;z-index:5}}
+</style></head><body>
+<header><div class="wrap nav"><a class="logo" href="index.html"><span class="mark"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><circle cx="12" cy="16.5" r="3.5"/></svg></span>Teto <span class="logo-amp">&amp;</span> Troco<i>.</i></a>
+<nav class="menu"><a href="index.html">Início</a><a href="calculadora-mei.html">Calculadora</a><a href="artes.html">Artes</a><a href="ferramentas.html">Ferramentas</a><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a></nav><button class="theme-btn" aria-pressed="false" aria-label="Alternar tema claro/escuro">🌙</button></div></header>
+
+<main class="wrap">
+<section class="hero"><p class="eyebrow">Grátis · Sem cadastro · No celular</p>
+<h1>Ferramentas do pequeno comércio: <em>pedido no WhatsApp</em> e etiqueta de preço.</h1>
+<p class="lead">Duas coisas que tomam tempo toda semana, resolvidas em segundos — e tudo fica no seu aparelho.</p></section>
+
+<div class="tools">
+<section class="panel" aria-label="Gerador de link WhatsApp">
+<h2>💬 Link de WhatsApp p/ pedidos</h2>
+<p class="hint">Gere o link que já abre a conversa com a mensagem pronta. Cole na bio do Instagram, no story ou no Google.</p>
+<label for="w-loja">Nome da loja</label><input type="text" id="w-loja" value="Minha Loja" maxlength="40">
+<label for="w-fone">WhatsApp da loja (com DDD)</label><input type="tel" id="w-fone" inputmode="numeric" placeholder="(11) 99999-9999" maxlength="20">
+<label for="w-tipo">Mensagem pronta</label>
+<select id="w-tipo">
+<option value="pedido">Fazer um pedido</option>
+<option value="cardapio">Pedir o cardápio</option>
+<option value="orcamento">Pedir orçamento</option>
+<option value="reserva">Reservar / encomendar</option>
+</select>
+<label for="w-extra">Detalhe (opcional)</label><input type="text" id="w-extra" placeholder="Ex.: entrega no bairro Centro" maxlength="80">
+<label>Seu link</label><div class="out" id="w-out">Digite o WhatsApp com DDD para gerar o link.</div>
+<button class="btnbig" id="w-copy" type="button">Copiar link</button>
+<button class="btnbig alt" id="w-open" type="button">Testar link</button>
+<p class="hint" id="w-msg" aria-live="polite"></p>
+</section>
+
+<section class="panel" aria-label="Etiquetas de preço">
+<h2>🏷️ Etiquetas de preço p/ imprimir</h2>
+<p class="hint">Uma etiqueta por linha, no formato <strong>produto; preço</strong>. Baixe a folha pronta e imprima ou mande para a gráfica.</p>
+<label for="e-loja">Nome da loja</label><input type="text" id="e-loja" value="Minha Loja" maxlength="40">
+<label for="e-logo">Logo (opcional)</label><input type="file" id="e-logo" accept="image/*">
+<label for="e-itens">Produtos e preços</label>
+<textarea id="e-itens" rows="6">Marmita do dia; R$ 19,90
+Suco natural 500ml; R$ 9,90
+Sobremesa da casa; R$ 12,90
+Combo família; R$ 59,90
+Refrigerante lata; R$ 6,90
+Água mineral; R$ 3,90</textarea>
+<label for="e-cor">Cor das etiquetas</label><input type="color" id="e-cor" value="#0b3d2e">
+<canvas id="etq" width="1240" height="1754"></canvas>
+<button class="btnbig sticky-dl" id="e-dl" type="button">⬇ Baixar folha de etiquetas (PNG)</button>
+</section>
+</div>
+
+<section class="banner"><h2>Arte para divulgar também é grátis</h2><p>Stories e feed com sua logo, foto e preço — ou o pack editável para subir no Canva.</p><a class="btn banner-link" href="artes.html">Criar arte →</a></section>
+</main>
+
+<footer><div class="wrap"><strong>Teto &amp; Troco</strong> — finanças e gestão para MEI e autônomo, sem complicação.<br>
+<span class="small"><strong>Aviso importante:</strong> conteúdo educativo e geral, não é consultoria contábil, fiscal ou financeira. Confira valores e prazos nas fontes oficiais (gov.br, Receita Federal, Sebrae). Veja o <a href="aviso-afiliados.html">aviso de afiliados</a> e a <a href="privacidade.html">política de privacidade</a>.</span></div></footer>
+
+<script>
+(function(){
+"use strict";
+function $(id){return document.getElementById(id)}
+// --- WhatsApp ---
+var MSGS={
+ pedido:function(l){return 'Olá, '+l+'! Quero fazer um pedido.'},
+ cardapio:function(l){return 'Olá, '+l+'! Pode me mandar o cardápio de hoje?'},
+ orcamento:function(l){return 'Olá, '+l+'! Quero pedir um orçamento.'},
+ reserva:function(l){return 'Olá, '+l+'! Quero fazer uma reserva/encomenda.'}
+};
+function waLink(){
+  var fone=$('w-fone').value.replace(/\D/g,'');
+  if(fone.length>=10&&fone.length<=11)fone='55'+fone;
+  if(fone.length<12)return '';
+  var msg=MSGS[$('w-tipo').value]($('w-loja').value.trim()||'loja');
+  var extra=$('w-extra').value.trim(); if(extra)msg+=' '+extra;
+  return 'https://wa.me/'+fone+'?text='+encodeURIComponent(msg);
+}
+function waDraw(){var l=waLink();$('w-out').textContent=l||'Digite o WhatsApp com DDD para gerar o link.';return l}
+['w-loja','w-fone','w-tipo','w-extra'].forEach(function(id){$(id).addEventListener('input',waDraw)});
+$('w-copy').addEventListener('click',function(){
+  var l=waDraw();if(!l){$('w-msg').textContent='Falta o número com DDD.';return}
+  function ok(){$('w-msg').textContent='Link copiado! Cole na bio do Instagram.'}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(l).then(ok,function(){$('w-msg').textContent=l})}
+  else{$('w-msg').textContent=l}
+});
+$('w-open').addEventListener('click',function(){var l=waDraw();if(l)window.open(l,'_blank')});
+waDraw();
+// --- Etiquetas ---
+var cv=$('etq'),ctx=cv.getContext('2d'),logo=null;
+function rr(x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath()}
+function drawEtq(){
+  var W=cv.width,H=cv.height,cor=$('e-cor').value;
+  ctx.fillStyle='#ffffff';ctx.fillRect(0,0,W,H);
+  var itens=$('e-itens').value.split('\n').map(function(l){return l.trim()}).filter(Boolean).slice(0,12);
+  var cols=2,rows=Math.ceil(Math.max(itens.length,1)/cols),m=48,gap=28;
+  var cw=(W-2*m-gap)/cols,ch=(H-2*m-gap*(rows-1))/rows;
+  itens.forEach(function(linha,i){
+    var parts=linha.split(';'),nome=(parts[0]||'').trim(),preco=(parts[1]||'').trim();
+    var x=m+(i%cols)*(cw+gap),y=m+Math.floor(i/cols)*(ch+gap);
+    ctx.strokeStyle=cor;ctx.lineWidth=5;rr(x,y,cw,ch,28);ctx.stroke();
+    ctx.fillStyle=cor;rr(x,y,cw,64,28);ctx.fill();ctx.fillRect(x,y+36,cw,28);
+    ctx.fillStyle='#ffffff';ctx.font='700 34px system-ui,sans-serif';ctx.textAlign='center';
+    ctx.fillText($('e-loja').value.trim()||'Minha Loja',x+cw/2,y+44);
+    if(logo){var s=Math.min(120/logo.width,120/logo.height);ctx.drawImage(logo,x+cw/2-logo.width*s/2,y+78,logo.width*s,logo.height*s)}
+    ctx.fillStyle='#111827';ctx.font='800 46px system-ui,sans-serif';
+    ctx.fillText(nome,x+cw/2,y+ch/2+40,cw-40);
+    ctx.fillStyle=cor;ctx.font='900 84px system-ui,sans-serif';
+    ctx.fillText(preco,x+cw/2,y+ch-56,cw-40);
+    ctx.textAlign='left';
+  });
+}
+['e-loja','e-itens','e-cor'].forEach(function(id){$(id).addEventListener('input',drawEtq)});
+$('e-logo').addEventListener('change',function(){
+  var f=this.files&&this.files[0];if(!f)return;
+  var img=new Image();img.onload=function(){logo=img;drawEtq()};img.src=URL.createObjectURL(f);
+});
+$('e-dl').addEventListener('click',function(){
+  drawEtq();cv.toBlob(function(b){
+    var a=document.createElement('a');a.href=URL.createObjectURL(b);
+    a.download='etiquetas-de-preco.png';document.body.appendChild(a);a.click();a.remove();
+    setTimeout(function(){URL.revokeObjectURL(a.href)},4000);
+  },'image/png');
+});
+drawEtq();
+})();
+</script>
+<script defer src="assets/app.js?v=5"></script></body></html>

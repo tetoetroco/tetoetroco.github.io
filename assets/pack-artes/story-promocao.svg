@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" font-family="Arial, Helvetica, sans-serif">
+<rect width="1080" height="1920" fill="#0B3D2E"/><rect width="1080" height="18" fill="#FACC15"/>
+<rect x="72" y="64" width="210" height="210" rx="28" fill="#FACC15"/>
+<text x="177" y="185" font-size="52" font-weight="bold" fill="#0B3D2E" text-anchor="middle">LOGO</text>
+<text x="320" y="160" font-size="54" font-weight="bold" fill="#FFFFFF">Nome da sua loja</text>
+<rect x="72" y="330" width="330" height="72" rx="36" fill="#FACC15"/>
+<text x="237" y="380" font-size="40" font-weight="bold" fill="#0B3D2E" text-anchor="middle">PROMOÇÃO</text>
+<text x="72" y="540" font-size="92" font-weight="bold" fill="#FFFFFF">Promoção da semana!</text>
+<text x="72" y="630" font-size="46" fill="#FFFFFF">Produto fresquinho, feito hoje.</text>
+<text x="72" y="690" font-size="46" fill="#FFFFFF">Garanta o seu antes que acabe!</text>
+<rect x="72" y="750" width="936" height="620" rx="36" fill="#FACC15"/>
+<text x="540" y="1040" font-size="54" font-weight="bold" fill="#0B3D2E" text-anchor="middle">COLOQUE A FOTO DO PRODUTO</text>
+<text x="72" y="1460" font-size="48" fill="#FFFFFF">De R$ 29,90</text>
+<rect x="72" y="1500" width="520" height="168" rx="42" fill="#FACC15"/>
+<text x="332" y="1615" font-size="110" font-weight="bold" fill="#0B3D2E" text-anchor="middle">R$ 19,90</text>
+<rect x="190" y="1740" width="700" height="112" rx="56" fill="#FFFFFF"/>
+<text x="540" y="1812" font-size="52" font-weight="bold" fill="#0B3D2E" text-anchor="middle">Peça pelo WhatsApp</text>
+</svg>

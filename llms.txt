@@ -11,3 +11,7 @@
 - [Fluxo de caixa do MEI](https://tetoetroco.github.io/posts/fluxo-de-caixa-mei-planilha-simples.html)
 - [Taxa da maquininha](https://tetoetroco.github.io/posts/taxa-maquininha-mei-como-comparar.html)
 - [Sobre](https://tetoetroco.github.io/sobre.html)
+
+- Declaração anual do MEI 2027 (DASN-SIMEI): prazo, passo a passo e multa: https://tetoetroco.github.io/posts/declaracao-anual-mei-2027-dasn-simei-passo-a-passo.html
+- Nota fiscal do MEI em 2027: quando emitir e como usar o Emissor Nacional (NFS-e): https://tetoetroco.github.io/posts/nota-fiscal-mei-2027-nfse-emissor-nacional.html
+- MEI precisa de conta PJ? Como separar o dinheiro da empresa do pessoal: https://tetoetroco.github.io/posts/mei-precisa-conta-pj-separar-dinheiro-empresa-pessoal.html

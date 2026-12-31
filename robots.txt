@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://tetoetroco.github.io/sitemap.xml
